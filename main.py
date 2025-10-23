@@ -72,7 +72,7 @@ with mp_hands.Hands(
                 cy = int(sum([p.y for p in lm]) / len(lm) * h)
                 hands_to_draw.append((fingers_up, cx, cy))
 
-        # Draw per-hand counts above hands 
+        # Draw per-hand counts above hands
         for count, cx, cy in hands_to_draw:
             text = str(count)
             font = cv2.FONT_HERSHEY_SIMPLEX
